@@ -1,0 +1,19 @@
+
+<h2>Ventas</h2>
+
+<input [(ngModel)]="nuevaVenta.cliente_id" placeholder="Cliente ID">
+<input [(ngModel)]="nuevaVenta.producto_id" placeholder="Producto ID">
+<input [(ngModel)]="nuevaVenta.cantidad" placeholder="Cantidad">
+<input [(ngModel)]="nuevaVenta.total" placeholder="Total">
+
+<button (click)="registrarVenta()">
+  Registrar Venta
+</button>
+
+<ul>
+  <li *ngFor="let venta of ventas">
+    Venta #{{ venta.venta_id }}
+    - Total: ${{ venta.total }}
+  </li>
+</ul>
+

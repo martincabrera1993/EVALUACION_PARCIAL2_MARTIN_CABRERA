@@ -1,0 +1,17 @@
+<h2>Clientes</h2>
+
+<input [(ngModel)]="nuevoCliente.nombre" placeholder="Nombre">
+<input [(ngModel)]="nuevoCliente.apellido" placeholder="Apellido">
+<input [(ngModel)]="nuevoCliente.email" placeholder="Email">
+<input [(ngModel)]="nuevoCliente.telefono" placeholder="Teléfono">
+
+<button (click)="agregarCliente()">
+  Agregar
+</button>
+
+<ul>
+  <li *ngFor="let cliente of clientes">
+    {{ cliente.nombre }}
+    {{ cliente.apellido }}
+  </li>
+</ul>
